@@ -1,8 +1,11 @@
 Welcome to the Clandestine-Meetings-Mod!
+New ores spawning throughout the world (spectator/survival mode):
 ![2022-09-25_23 12 52](https://user-images.githubusercontent.com/93224930/193709906-1972d964-2719-4c38-a70b-e9d46418e25e.png)
 ![2022-09-25_23 14 12](https://user-images.githubusercontent.com/93224930/193709907-a5c00015-3279-45d8-a2f2-a338df1af544.png)
 ![2022-09-25_23 14 34](https://user-images.githubusercontent.com/93224930/193709909-338409c3-0f20-4afe-8b78-fd79de2dc1c7.png)
 ![2022-09-25_23 23 49](https://user-images.githubusercontent.com/93224930/193709911-146519e0-fd12-4675-90bf-4657030f535e.png)
+
+
 ![2022-10-03_20 15 26](https://user-images.githubusercontent.com/93224930/193709912-718b2120-6c77-4c49-b68d-be4dfda6194b.png)
 ![2022-10-03_20 19 25](https://user-images.githubusercontent.com/93224930/193709913-d36da774-8bf8-4bd2-abd0-d5993766c244.png)
 ![2022-10-03_20 29 22](https://user-images.githubusercontent.com/93224930/193709914-48828b79-6d24-4870-b4f8-f108d4d868b6.png)
