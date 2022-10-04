@@ -12,7 +12,7 @@ New ores spawning throughout the world (spectator/survival mode):
 How you look wearing your brand new armor:
 ![2022-10-03_20 19 25](https://user-images.githubusercontent.com/93224930/193709913-d36da774-8bf8-4bd2-abd0-d5993766c244.png)
 
-Smelting and Crafting with the new items:
+Some Examples of Smelting and Crafting with the new items:
 ![2022-10-03_20 29 22](https://user-images.githubusercontent.com/93224930/193709914-48828b79-6d24-4870-b4f8-f108d4d868b6.png)
 ![2022-10-03_20 30 39](https://user-images.githubusercontent.com/93224930/193709915-3f5a5b8c-58fd-4e55-a92d-91942a4719a9.png)
 ![2022-10-03_20 34 22](https://user-images.githubusercontent.com/93224930/193709917-f35ad908-b964-445d-a9ef-7e0c28e3e928.png)
